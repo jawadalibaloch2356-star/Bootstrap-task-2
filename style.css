@@ -1,0 +1,30 @@
+body{
+    background-color: #F3F8FF;
+}
+.hero {
+    background-color: #F3F8FF;  /* Light background */
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-title {
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #0A68FF; /* Blue highlight */
+}
+
+.hero-description {
+    color: #555;
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+.hero-img {
+    width: 480px;       /* Control size */
+    height: auto;
+}
